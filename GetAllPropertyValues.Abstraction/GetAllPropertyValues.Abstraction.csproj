@@ -1,0 +1,11 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <RootNamespace>GetAllPropertyValues.Abstraction</RootNamespace>
+    <!-- NuGet info -->
+    <PackageId>GetAllPropertyValues.Abstraction</PackageId>
+    <Version>1.0.1</Version>
+    <Authors>tsctsc6</Authors>
+    <Description>Abstraction of GetAllPropertyValues.Generator</Description>
+  </PropertyGroup>
+</Project>

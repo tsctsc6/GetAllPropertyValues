@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GetAllPropertyValues.Abstraction/GetAllPropertyValues.Abstraction.csproj" />
+  <Project Path="GetAllPropertyValues.Generator/GetAllPropertyValues.Generator.csproj" />
+  <Project Path="GetAllPropertyValues.Test/GetAllPropertyValues.Test.csproj" />
+</Solution>
